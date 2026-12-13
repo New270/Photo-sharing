@@ -1,0 +1,8 @@
+{
+  "name": "photo-sharing",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix photo-sharing-server && npm install --prefix photo-sharing-v1/photo-sharing-v1",
+    "start": "npm start --prefix photo-sharing-server & npm start --prefix photo-sharing-v1/photo-sharing-v1 & wait"
+  }
+}

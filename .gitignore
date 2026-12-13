@@ -1,0 +1,35 @@
+# Dependencies & build outputs
+**/node_modules/
+**/build/
+/photo-sharing-v1/photo-sharing-v1/coverage/
+
+# Environment secrets (keep .env.example)
+**/.env
+**/.env.*
+!**/.env.example
+
+# OS / IDE / logs
+**/.DS_Store
+**/.idea/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local study notes, test collections, and redundant lockfiles
+/REQUIREMENTS.md
+/BACKEND_GUIDE.md
+/bruno/
+/photo-sharing-v1/package-lock.json
+/photo-sharing-server/yarn.lock
+
+# Photos created during local demos are data, not source files.
+/photo-sharing-server/images/[0-9]*.jpg
+
+# Optional Create React App scaffold kept locally only.
+/photo-sharing-server/README.md
+/photo-sharing-v1/photo-sharing-v1/.gitignore
+/photo-sharing-v1/photo-sharing-v1/README.md
+/photo-sharing-v1/photo-sharing-v1/src/App.test.js
+/photo-sharing-v1/photo-sharing-v1/src/logo.svg
+/photo-sharing-v1/photo-sharing-v1/src/setupTests.js
